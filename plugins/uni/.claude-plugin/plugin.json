@@ -1,0 +1,12 @@
+{
+  "name": "uni",
+  "version": "1.0.0",
+  "description": "Gia sư Toán & Khoa học bậc đại học: Intuition-First, không giải hộ, kiểm tra kiến thức nền, lưu tiến độ theo môn.",
+  "author": {
+    "name": "papts0909"
+  },
+  "homepage": "https://github.com/papts0909/uni-tutor",
+  "repository": "https://github.com/papts0909/uni-tutor",
+  "license": "AGPL-3.0-only",
+  "keywords": ["education", "math", "science", "tutor", "vietnamese"]
+}

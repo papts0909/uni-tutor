@@ -1,0 +1,14 @@
+{
+  "name": "uni-tutor",
+  "description": "Gia sư Toán & Khoa học bậc đại học cho Claude, bằng tiếng Việt.",
+  "owner": {
+    "name": "papts0909"
+  },
+  "plugins": [
+    {
+      "name": "uni",
+      "source": "./plugins/uni",
+      "description": "Gia sư Toán & Khoa học bậc đại học: Intuition-First, không giải hộ, kiểm tra kiến thức nền, lưu tiến độ theo môn."
+    }
+  ]
+}
