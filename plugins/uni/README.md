@@ -20,9 +20,28 @@ Plugin cho Claude giúp học Toán và các môn khoa học bậc đại học 
 
 Khi cài, chọn scope **local** hoặc **project** để plugin chỉ chạy trong thư mục bạn dùng để học. Tiến độ được ghi vào `syllabus_progress/` trong thư mục đó.
 
-### Claude.ai / tab Chat
+### Claude.ai / tab Chat (web, desktop, điện thoại)
 
-Vào **Customize → Plugins → Add → Add marketplace**, nhập `papts0909/uni-tutor`, rồi cài plugin **uni**. Tab Chat không có thư mục để ghi file, nên Claude sẽ in nội dung file tiến độ cho bạn tự lưu. Buổi sau, bạn đính kèm lại file đó.
+Lệnh `/plugin` chỉ chạy trong Claude Code, không gõ được trong tab Chat. Có hai cách:
+
+**Cách 1 — Project (dễ nhất):**
+
+1. Vào **Projects → Create project**, đặt tên ví dụ "Gia sư Toán".
+2. Ở **Project knowledge**, tải lên hai file:
+   [`SKILL.md`](plugins/uni/skills/tutor/SKILL.md) và
+   [`progress-template.md`](plugins/uni/skills/tutor/references/progress-template.md).
+3. Ở **Project instructions**, dán:
+   > Bạn là gia sư. Luôn làm đúng theo quy tắc trong file SKILL.md. Mẫu file tiến độ nằm trong progress-template.md.
+4. Mọi cuộc chat trong Project đó đều là gia sư; cứ gõ thẳng câu hỏi hoặc đề bài.
+
+**Cách 2 — Tải skill lên tài khoản:**
+
+1. Tải [`dist/tutor.zip`](dist/tutor.zip).
+2. Vào **Settings → Capabilities**, bật **Code execution and file creation**.
+3. Ở mục **Skills**, chọn **Upload skill** và tải `tutor.zip` lên, rồi bật skill **tutor**.
+4. Claude tự dùng skill khi câu hỏi phù hợp, hoặc gọi thẳng: "Dùng skill tutor: bài này giải phương trình $y' = 2xy$".
+
+Tab Chat không có thư mục để ghi file, nên Claude sẽ in nội dung file tiến độ cho bạn tự lưu. Buổi sau, bạn đính kèm lại file đó (với Project: tải nó vào Project knowledge, thay bản cũ).
 
 ## Sử dụng
 
@@ -41,6 +60,7 @@ plugins/uni/
 └── skills/tutor/
     ├── SKILL.md                       # quy tắc + quy trình dạy
     └── references/progress-template.md
+dist/tutor.zip                         # skill đóng gói để tải lên Claude.ai
 ```
 
 ## Nguồn và giấy phép
